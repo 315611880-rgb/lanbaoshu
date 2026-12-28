@@ -2,7 +2,7 @@
 
 **小蓝书**是一款中文 Codex Skill，帮助成年男性分析生活中的具体选择。遇到一件难办的事，可以先弄清事实和猜测，再看谁能作决定、谁承担代价，以及什么新证据会让自己改主意。
 
-[下载「小蓝书」安装包](https://github.com/315611880-rgb/xiaolanshu/raw/refs/heads/main/xiaolanshu.zip) · [查看技能指令](./skills/xiaolanshu/SKILL.md) · [查看情境示例](./skills/xiaolanshu/references/decisions.md)
+[下载「小蓝书」安装包](https://github.com/xiaolanshuAI/xiaolanshu/raw/refs/heads/main/xiaolanshu.zip) · [查看技能指令](./skills/xiaolanshu/SKILL.md) · [查看情境示例](./skills/xiaolanshu/references/decisions.md)
 
 ## 《蓝宝书》成年男性的人生自助手册
 
@@ -40,7 +40,7 @@
 在 Codex 中发送下面的安装请求。也可以下载 ZIP，解压后将整个 `xiaolanshu` 文件夹放入 Codex 的技能目录。
 
 ```text
-请用 $skill-installer 从 https://github.com/315611880-rgb/xiaolanshu/tree/main/skills/xiaolanshu 安装「小蓝书」技能。
+请用 $skill-installer 从 https://github.com/xiaolanshuAI/xiaolanshu/tree/main/skills/xiaolanshu 安装「小蓝书」技能。
 ```
 
 安装后，可以用一个现实问题开始。
@@ -98,7 +98,7 @@ $xiaolanshu
 
 推荐署名方式
 
-> 《蓝宝书》初版 · 315611880-rgb · [原作](https://github.com/315611880-rgb/xiaolanshu) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+> 《蓝宝书》初版 · xiaolanshuAI · [原作](https://github.com/xiaolanshuAI/xiaolanshu) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 [中文法律文本](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.zh-hans) · [仓库内的许可全文](./LICENSE)
 
