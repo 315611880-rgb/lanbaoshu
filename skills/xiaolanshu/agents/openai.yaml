@@ -1,4 +1,4 @@
 interface:
   display_name: "小蓝书"
-  short_description: "从男性视角复盘亲密关系，分清事实与猜测，识别双方责任、边界和去留依据"
-  default_prompt: "请用 $xiaolanshu 分析这段感情，指出我可能误读了什么、哪些问题确实存在，以及下一步我能怎么做。"
+  short_description: "成年男性的人生自助手册，帮助理清现实困境、比较选择、确定下一步行动"
+  default_prompt: "请用 $xiaolanshu 帮我分析眼下这件事，哪些是事实，哪些是我的猜测，我有哪些选择，下一步怎么做？"

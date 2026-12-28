@@ -1,10 +1,35 @@
 # 小蓝书
 
-**小蓝书** 是一个从男性视角复盘亲密关系的中文 Codex Skill。它参考《亲密关系》《成人依恋》等 [10 本著作与 5 项研究](./skills/xiaolanshu/references/books.md)，帮助你分清事实和猜测，判断双方各自该承担什么，也给你一句能说出口的话或一个自己能做的决定。
+**小蓝书**是一款中文 Codex Skill，帮助成年男性分析生活中的具体选择。遇到一件难办的事，可以先弄清事实和猜测，再看谁能作决定、谁承担代价，以及什么新证据会让自己改主意。
 
 [下载「小蓝书」安装包](https://github.com/315611880-rgb/xiaolanshu/raw/refs/heads/main/xiaolanshu.zip) · [查看技能指令](./skills/xiaolanshu/SKILL.md) · [查看情境示例](./skills/xiaolanshu/references/decisions.md)
 
-### 安装和使用
+## 《蓝宝书》成年男性的人生自助手册
+
+[PDF 阅读版（57 页）](./蓝宝书.pdf)　[EPUB 电子书](./蓝宝书.epub)　[Word 可编辑版](./蓝宝书.docx)
+
+公司请许川去邻市带队。多出来的收入能不能覆盖房租和路费？谁去接孩子？如果他拒绝这次机会，以后会不会怪家人？同一件事贯穿八篇，另有四十个独立的生活案例，每章都附经典文献出处。书末有一页可填写的决策手记。
+
+| 篇章 | 主题 |
+| --- | --- |
+| 认识自己 | 自我、男性角色、情绪、欲望、孤独 |
+| 两性与亲密关系 | 爱情、择偶、性与同意、婚姻、离别 |
+| 家庭与人际关系 | 家庭、父母、父职、友情、人际 |
+| 事业与财富 | 职业选择、职场、财富、商业、风险 |
+| 权力与社会 | 政治、权力、阶层、法律、博弈 |
+| 认知与文化 | 文化、人性、认知、学习、信息 |
+| 生活与生存 | 身体、时间、生活、审美、危机 |
+| 命运与生命 | 挫折、命运、信仰、衰老、生死 |
+
+[按问题查找四十个主题](./skills/xiaolanshu/references/framework.md)　[亲密关系分析方法](./skills/xiaolanshu/lanbaoshu.md)　[关系研究书目](./skills/xiaolanshu/references/books.md)
+
+### 研究增订
+
+[2026 年 12 月 28 日研究笔记](./research/2026-12-28.md)涉及两个问题。一次落选能说明多少事？拒绝帮忙时，怎样判断自己在保护边界还是顾虑面子？两条增订待周审，单独保留，未并入上面的书稿。
+
+安装包附[分析方法与反例](./skills/xiaolanshu/references/methods.md)。公开版使用随包提供的资料，可离线查阅。私人云端笔记和自动同步任务不随安装包发布。
+
+## 安装和使用
 
 在 Codex 中发送下面的安装请求。也可以下载 ZIP，解压后将整个 `xiaolanshu` 文件夹放入 Codex 的技能目录。
 
@@ -12,7 +37,15 @@
 请用 $skill-installer 从 https://github.com/315611880-rgb/xiaolanshu/tree/main/skills/xiaolanshu 安装「小蓝书」技能。
 ```
 
-安装后，在新对话中输入 `$xiaolanshu`，加上你最想弄清的一件事。例如，试试这个虚构场景。
+安装后，可以用一个现实问题开始。
+
+```text
+$xiaolanshu
+领导请我带新团队，原来的项目却没人接手。怎么判断这次机会值不值得接？
+帮我列出答应之前需要核实的事，再写一段能和领导商量的话。
+```
+
+如果想复盘亲密关系，在新对话中输入 `$xiaolanshu`，加上你最想弄清的一件事。例如，试试这个虚构场景。
 
 ```text
 $xiaolanshu
@@ -31,15 +64,15 @@ $xiaolanshu
 
 建议从一小段已隐去姓名、账号和地点的对话开始。请勿把私人记录上传到公开仓库或贴进 Issues。需要比较谁先开口、消息间隔多久时，可用[本地统计工具](./skills/xiaolanshu/references/chat.md)。脚本只读取时间和发言人。回复速度无法衡量一个人有多爱你。
 
-## 配套读物《蓝宝书》
+## 亲密关系初版存档
 
 **男性容易误读的十二个亲密关系瞬间** · 初版
 
 从聊天到凌晨却只想做朋友，到分开时还会拥抱，《蓝宝书》用十二个日常场景讨论亲密关系里容易发生的误读。
 
-- [PDF 阅读版](./蓝宝书.pdf)（35 页）
-- [EPUB 电子书](./蓝宝书.epub)
-- [Word 可编辑版](./蓝宝书.docx)
+- [PDF 阅读版](./editions/亲密关系初版/蓝宝书.pdf)（35 页）
+- [EPUB 电子书](./editions/亲密关系初版/蓝宝书.epub)
+- [Word 可编辑版](./editions/亲密关系初版/蓝宝书.docx)
 - [山海封面包](./蓝宝书-山海封面.zip)（封面、无字插图及创作提示词）
 
 ## 分享与署名
@@ -54,3 +87,4 @@ $xiaolanshu
 > 《蓝宝书》初版 · 315611880-rgb · [原作](https://github.com/315611880-rgb/xiaolanshu) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 [中文法律文本](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.zh-hans) · [仓库内的许可全文](./LICENSE)
+
